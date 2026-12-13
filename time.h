@@ -10,7 +10,7 @@
 
 #include <stdint.h>
 
-#define TIME_24_HOUR 	100000
+#define TIME_24_HOUR 	86400
 
 typedef struct{
 	volatile uint8_t flag_timer;
